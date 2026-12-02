@@ -1,0 +1,26 @@
+import react from 'react'
+import styles from './TopProjects.module.css'
+
+const TopProjects = () =>{
+
+    return(
+        <div>
+            <ul className = {styles.container}>
+            <li>
+               item 1 
+            </li>
+             <li>
+               item 2 
+            </li>
+             <li>
+               item 3 
+            </li>
+             <li>
+               item 4 
+            </li>
+            </ul>
+        </div>
+    )
+
+}
+export default TopProjects
