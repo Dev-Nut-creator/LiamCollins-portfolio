@@ -1,24 +1,44 @@
-import react from 'react'
+import react, { useState } from 'react'
 import styles from './TopProjects.module.css'
+import ProjectButton from '../ProjectButton/ProjectButton.jsx'
+import placeHolder from '../../../assets/placeholder.png'
+import {AiOutlineMenu,AiOutlineClose} from 'react-icons/ai'
+
 
 const TopProjects = () =>{
 
+    const [openA,setOpenA] = useState(false);
+    const [openB,setOpenB] = useState(false);
+
+    const NuttyEngine = <ProjectButton open = {setOpenA} image={placeHolder} w = {140} h = {100} projectName={"NuttyEngine"} tags={"C++"}></ProjectButton>
+    const Net_Break = <ProjectButton open = {setOpenB} image = {placeHolder} w = {140} h = {100} projectName={"Net-Break"} tags = {"Godot"}></ProjectButton>
+    
+ 
     return(
         <div>
             <ul className = {styles.container}>
-            <li>
-               item 1 
-            </li>
-             <li>
-               item 2 
-            </li>
-             <li>
-               item 3 
-            </li>
-             <li>
-               item 4 
-            </li>
+                <li> 
+                    {NuttyEngine}
+                </li>
+                <li>
+                    {Net_Break}
+                </li>
             </ul>
+            <div className={styles.slider_container}>
+
+            </div>
+
+            {openA ? <div className={styles.panel}>
+                <div className={styles.close_btn} onClick={()=>{setOpenA(false)}}>
+                    <AiOutlineClose size = {25}></AiOutlineClose>
+                </div>                
+            </div> : <></>}
+            {openB ? <div className={styles.panel}>
+                <div className={styles.close_btn} onClick={()=>{setOpenB(false)}}>
+                    <AiOutlineClose size = {25}></AiOutlineClose>
+                </div>                
+            </div> : <></>}
+
         </div>
     )
 

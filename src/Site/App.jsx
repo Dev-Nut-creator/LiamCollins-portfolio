@@ -3,6 +3,8 @@ import NavBar from './Components/NavBar/NavBar.jsx'
 import Hero from './Components/Hero/Hero.jsx'
 import AboutMe from './Components/AboutMe/AboutMe.jsx'
 import TopProjects from './Components/TopProjects/TopProjects.jsx'
+import Divider from './Components/Divider/Divider.jsx'
+
 function App()
 {
     return(
@@ -10,6 +12,7 @@ function App()
             <NavBar/>
             <Hero/>
             <AboutMe/>
+            <Divider/>
             <TopProjects/>
         </div>
     )

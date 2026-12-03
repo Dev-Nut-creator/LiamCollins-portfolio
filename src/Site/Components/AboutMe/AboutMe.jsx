@@ -7,7 +7,11 @@ const AboutMe = () =>
     return(
         <div>
             <div className={styles.buttonContainer}>
-                <button className={styles.button} onClick = {() => setAbtState(!abtState)}/>
+                <button className={styles.button} onClick = {() => setAbtState(!abtState)}>
+                    <div className={styles.buttonText}>
+                        About Me
+                    </div>
+                </button>
             </div>
             {abtState ? <div className={styles.textSection}><div className={styles.textBody}/></div>: <></>}
         

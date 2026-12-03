@@ -1,33 +1,40 @@
 import React , {useState} from 'react'
 import styles from './NavBar.module.css'
 import {AiOutlineMenu,AiOutlineClose,AiOutlineSearch,AiOutlineUser} from 'react-icons/ai'
+import AllProjects from '../AllProjects/AllProjects'
 
 
 const NavBar = () => {
     const [nav,setNav] = useState(false)
+    const [all,setAll] = useState(false)
+
         return(
+        <div>
             <header className={styles.navbar}>
-            <nav>
-                <ul className = {nav ? [styles.menu,styles.active].join(' ') : styles.menu}>
-                    <li>
-                        <a href="/">Download CV</a>
-                    </li>
-                    <li>
-                        <a href="/">All Projects</a>
-                    </li>
-                    <li>
-                        <AiOutlineUser size = {25} style ={{marginTop: '6px'}}/>
-                    </li>
-                </ul>
-            </nav>
-            <div onClick ={()=>setNav(!nav)} className={styles.mobile_btn}>
-                {nav ? <AiOutlineClose size = {25}/> :<AiOutlineMenu size ={25}/> }
-                
-                
-            </div>
+                <nav>
+                    <ul className = {nav ? [styles.menu,styles.active].join(' ') : styles.menu}>
+                        <li>
+                            <button className={styles.button} onClick={()=>{window.open("https://drive.google.com/file/d/1C0brizohHxUNw9-HLZVNEGbQZ-QIuHeq/view?usp=sharing")}}>Download CV</button>
+                        </li>
+                        <li>
+                            <button className={styles.button} onClick={()=>setAll(!all)}>All Projects</button>
+                        </li>
+                    </ul>
+                </nav>
+                <div onClick ={()=>{setNav(!nav); if(all) setAll(false);}} className={styles.mobile_btn}>
+                    {nav ? <AiOutlineClose size = {25}/> :<AiOutlineMenu size ={25}/>}
+                </div>
             </header>
+            {all ? <AllProjects> </AllProjects>: <></>}
+            {all ? <div onClick={()=>{setAll(!all)}} className= {styles.alt_mobile_btn}>
+                <AiOutlineClose size = {25}/>
+            </div>:<></>}
+            
+
+        </div>
         )
 
     }
 
 export default NavBar
+

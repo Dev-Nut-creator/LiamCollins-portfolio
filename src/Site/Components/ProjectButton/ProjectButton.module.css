@@ -1,0 +1,76 @@
+
+@media screen and (min-width:720px) {
+    
+    .button{
+        width: 400px;
+        height:400px;
+        display: flex;
+        flex-direction: column;
+        position:relative;
+        z-index: 0;
+    }
+    .panel{
+        display: flex;
+        position: fixed;
+        width:100%;
+        height:100%;
+        left: 0px;
+        top:0px;
+        background-color: white;
+        z-index: 4;
+    }
+    
+    .close_btn{
+    
+        
+    }
+    
+    .header{
+    
+    }
+    .tags{
+    
+    }
+    .buttonImage{
+        width : 100%;
+        height : 100%;
+        background-color: black;
+        display: flex;
+        background-size: cover;
+        background-position: 0 -1rem;
+        z-index: 1;
+    }
+}
+@media screen and (max-width:720px) {
+    
+    .button{
+        width: 150px;
+        height:150px;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        z-index: 0;
+    }
+
+    
+  
+    
+    .header{
+    
+    }
+    .tags{
+    
+    }
+    .buttonImage{
+        width : 100%;
+        height : 100%;
+        background-color: black;
+        display: flex;
+        background-size: cover;
+        background-position: 0 -1rem;
+        z-index: 1;
+
+    }
+}
+
+

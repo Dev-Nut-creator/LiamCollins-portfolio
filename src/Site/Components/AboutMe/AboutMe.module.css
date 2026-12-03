@@ -3,7 +3,7 @@
     width:100%;
     height:50px;
 
-    background-color: black;
+    
 
 }
 
@@ -14,19 +14,26 @@
     width: 100px;
     height: 35px;
     top : 5px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.buttonText{
+    font-family: 'Poppins',sans-serif;
+    color :aliceblue;
+
 }
 
 .textSection{
     display: flex;
     width: 100%;
     height: 400px;
-    background-color: white;
     animation-name: dropdown;
+    background-color: azure;
     animation-duration: 2s;
 }
 
 .textBody{
-    background-color: blue;
     width: 500px;
     height: 400px;
 
@@ -34,11 +41,26 @@
     animation-duration: 2s;
 
 }
+
+.button{
+    display: flex;
+    position: relative;
+    width:100px;
+    height:40px;
+    justify-content: center;
+    align-items: center;
+    border-color: aliceblue;
+    border-style: solid;
+    color: aliceblue;
+    background-color: #3A506B;
+    border-radius: 20px;
+}
+
 @media screen and (max-width: 720px) {
     
     .textBody
     {
-        background-color: blue;
+        
         width: 360px;
         height:100%;
         animation-name: dropdownNew;

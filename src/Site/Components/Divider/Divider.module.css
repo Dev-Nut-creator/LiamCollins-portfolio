@@ -1,0 +1,10 @@
+.solidLine{
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-color: azure;
+    border-style: solid;
+    width: 100%;
+    flex-direction: column;
+}
