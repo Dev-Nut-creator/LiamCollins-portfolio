@@ -1,6 +1,6 @@
 import react from 'react'
 import styles from './Hero.module.css'
-import Profile from '../../../assets/placeholder.png'
+import Profile from '../../../assets/profile-2.webp'
 
 const Hero = () =>{
 

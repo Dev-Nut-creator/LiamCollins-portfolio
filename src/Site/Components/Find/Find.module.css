@@ -1,83 +1,20 @@
-.find{
-    max-width: 100vw;
-    margin: auto auto; 
+
+@media screen and (min-width: 720px) {
+    .find{
     display: flex;
     flex-direction: column;
-    position: relative;
-    bottom:200px;    
-}
-
-.heading h1{
-    
-      display: flex;
-        position:relative;
-        top :460px;
-        font-size: 1.5rem;
-        text-align: center;
-        padding: 1.5rem;
-        color:aliceblue;
-    
-}
-
-.heading p{
-    text-align: center;
-}
-
-.text_bg{
-    background: aliceblue;
-    height: 30px;
-    max-width: 650px;
-    margin: auto;
-    position:absolute;
-    left: 0;
-    right:0;
-}
-
-.text_bg p{
-    font-size: 1.4rem;
-    margin-top: -.6rem;
-}
-
-.swiper{
-    padding: 30rem 0;
-
-}
-
-.card{
-    margin :.5rem;
-    border-radius: 10px;
-    box-shadow: azure 0px 2px 8px 0px;
-
-}
-.card p{
-    display: flex;
-    color: azure;
+    width: 100%;
+    height : 100%;
     justify-content: center;
-    align-items: center;
-}
-.card img{
-    width:100%;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
-    height: 150px;
-    object-fit: cover;
-}
-
-@media screen and (max-width : 720px) 
-{
-    .find{
-        max-width: 100%;
-        margin: auto; 
-        display: flex;
-        flex-direction: column;
-        position: relative;
-        bottom:700px;    
-        }
+    
+    }
 
     .heading h1{
+        
         display: flex;
+        justify-content: center;
         position:relative;
-        top :500px;
+        top :300px;
         font-size: 1.5rem;
         text-align: center;
         padding: 1.5rem;
@@ -105,10 +42,11 @@
     }
 
     .swiper{
-        padding: 30rem 0;
-        width: 100%;
+        padding: 20rem 0;
         justify-content: center;
         align-items: center;
+        width: 100%;
+
     }
 
     .card{
@@ -117,21 +55,99 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        width:130px;
-        margin :rem;
+        width:100%;
+        height:200px;
+        font-size: 0.9rem;
         border-radius: 10px;
         box-shadow: azure 0px 2px 8px 0px;
+
+    }
+    .card p{
+        display: flex;
+        color: azure;
+        justify-content: center;
+        align-items: center;
+    }
+    .card img{
+        width:100%;
+        height: 100%;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        object-fit: cover;
+    }
+}
+
+
+@media screen and (max-width : 720px) 
+{
+    .find{
+        display: flex;
+        flex-direction: column;
+        position: relative;
+        height : 400px;
+    }
+
+    .heading h1{
+        font-size: 1.5rem;
+        text-align: center;
+        color:aliceblue;
+    }
+
+    .heading p{
+        text-align: center;
+    }
+
+    .text_bg{
+        background: aliceblue;
+        height: 30px;
+        max-width: 650px;
+        margin: auto;
+        position:absolute;
+        left: 0;
+        right:0;
+    }
+
+    .text_bg p{
+        font-size: 1.4rem;
+        margin-top: -.6rem;
+    }
+
+    .swiper{
+        display: block;
+        width: 100%;
+        height:100%;
+        
+    }
+
+    .card{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width:100%;
+        height:150px;
+        
+        font-size: 0.9rem;
+        border-radius: 10px;
 
     }
     .card p{
         color: azure;
     }
     .card img{
+        display: block;
         width:100%;
+        height: 100%;
         border-top-left-radius: 10px;
         border-top-right-radius: 10px;
-        height: 100px;
-        object-fit: fill;
+        object-fit: cover;
+        object-position: center;
+
     }
+    .swiper_slide{
+        display: flex;
+        position: relative;
+        
+     }
 }
 

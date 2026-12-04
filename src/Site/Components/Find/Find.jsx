@@ -10,6 +10,10 @@ import 'swiper/css/navigation'
 
 import PlaceHolder from '../../../assets/placeholder.png'
 
+import Pulbere from '../../../assets/PulbereLogo.png'
+import ProtoLike from '../../../assets/Godot_icon.png'
+import GreedyCells from '../../../assets/GreedyCells.png'
+
 const Find = () =>{
 
     return(
@@ -25,33 +29,15 @@ const Find = () =>{
             <div className={styles.swiper}>
                 <Swiper
                     modules={[Navigation,Pagination,Scrollbar,A11y]}
-                    spaceBetween={0}
-                    slidesPerView={1}
-                    navigation
-                    breakpoints={{
-                 // when window width is >= 320px
-                        320: {
-                        slidesPerView: 2,
-                        spaceBetween: 20
-                        },
-                        // when window width is >= 480px
-                        480: {
-                        slidesPerView: 3,
-                        spaceBetween: 30
-                        },
-                        // when window width is >= 640px
-                        640: {
-                        slidesPerView: 3,
-                        spaceBetween: 40
-                        }
-                    }}
+                    slidesPerView={3}
+                    spaceBetween={10}
                     onSlideChange={() => console.log('slide change')}
                     onSwiper={(swiper) => console.log(swiper)}
                 >
-                    <SwiperSlide><Card image = {PlaceHolder} tags = "C++ | PS5" name = "Dalek Survivor"/></SwiperSlide>    
-                    <SwiperSlide><Card image = {PlaceHolder} tags = "C++ | UE5" name = "Pulbere"/></SwiperSlide>    
-                    <SwiperSlide><Card image = {PlaceHolder} tags = "Godot | WIP" name = "Protolike"/></SwiperSlide>    
-                    <SwiperSlide><Card image = {PlaceHolder} tags = "C++ | SFML" name = "GreedyCells"/></SwiperSlide>    
+                    <SwiperSlide className={styles.swiper_slide}><Card image = {PlaceHolder} tags = "C++ | PS5" name = "Dalek Survivor"/></SwiperSlide>    
+                    <SwiperSlide className={styles.swiper_slide}><Card image = {Pulbere} tags = "C++ | UE5" name = "Pulbere"/></SwiperSlide>    
+                    <SwiperSlide className={styles.swiper_slide}><Card image = {ProtoLike} tags = "Godot | WIP" name = "Protolike"/></SwiperSlide>    
+                    <SwiperSlide className={styles.swiper_slide}><Card image = {GreedyCells} tags = "C++ | SFML" name = "GreedyCells"/></SwiperSlide>    
                     
 
                 </Swiper>

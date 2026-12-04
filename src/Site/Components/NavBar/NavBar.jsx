@@ -3,7 +3,8 @@ import styles from './NavBar.module.css'
 import {AiOutlineMenu,AiOutlineClose,AiOutlineSearch,AiOutlineUser} from 'react-icons/ai'
 import AllProjects from '../AllProjects/AllProjects'
 
-
+import linkedinLogo from '../../../assets/linkedin-logo.png'
+import GithubLogo from '../../../assets/GithubLogo.png'
 const NavBar = () => {
     const [nav,setNav] = useState(false)
     const [all,setAll] = useState(false)
@@ -18,6 +19,16 @@ const NavBar = () => {
                         </li>
                         <li>
                             <button className={styles.button} onClick={()=>setAll(!all)}>Game Jams</button>
+                        </li>
+                        <li>
+                            <button className={styles.button} onClick={()=>window.open("https://www.linkedin.com/in/liam-collins-5192552b8/")}>
+                                <img src = {linkedinLogo} width = {100} height = {100}></img>
+                            </button>
+                        </li>
+                        <li>
+                            <button className={styles.button} onClick={()=>window.open("https://github.com/Dev-Nut-creator")}>
+                                <img src = {GithubLogo} width = {80} height = {80}></img>
+                            </button>
                         </li>
                     </ul>
                 </nav>
