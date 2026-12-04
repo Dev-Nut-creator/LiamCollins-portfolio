@@ -4,7 +4,7 @@ import Hero from './Components/Hero/Hero.jsx'
 import AboutMe from './Components/AboutMe/AboutMe.jsx'
 import TopProjects from './Components/TopProjects/TopProjects.jsx'
 import Divider from './Components/Divider/Divider.jsx'
-
+import Find from './Components/Find/Find.jsx'
 function App()
 {
     return(
@@ -14,6 +14,7 @@ function App()
             <AboutMe/>
             <Divider/>
             <TopProjects/>
+            <Find/>
         </div>
     )
 }

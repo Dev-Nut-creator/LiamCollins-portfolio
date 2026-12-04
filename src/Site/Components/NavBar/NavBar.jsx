@@ -17,7 +17,7 @@ const NavBar = () => {
                             <button className={styles.button} onClick={()=>{window.open("https://drive.google.com/file/d/1C0brizohHxUNw9-HLZVNEGbQZ-QIuHeq/view?usp=sharing")}}>Download CV</button>
                         </li>
                         <li>
-                            <button className={styles.button} onClick={()=>setAll(!all)}>All Projects</button>
+                            <button className={styles.button} onClick={()=>setAll(!all)}>Game Jams</button>
                         </li>
                     </ul>
                 </nav>
