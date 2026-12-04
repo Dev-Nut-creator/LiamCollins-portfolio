@@ -31,12 +31,38 @@ const TopProjects = () =>{
             {openA ? <div className={styles.panel}>
                 <div className={styles.close_btn} onClick={()=>{setOpenA(false)}}>
                     <AiOutlineClose size = {25}></AiOutlineClose>
-                </div>                
+                </div >
+                {/* //other panel elements go here */}
+                <div className={styles.content}>
+                    <h1>Nutty Engine</h1>
+                    <h2> High Performance C++ Game-Engine</h2>
+                    <div className={styles.roles}>
+                        <h3 >Worked On:</h3>
+                        <ul>
+                            <li>
+                                Rendering with BGFX
+                            </li>
+                            <li>
+                                Physics with Jolt Physics
+                            </li>
+                            <li>
+                                G.E.C.S System
+                            </li>
+                        </ul>
+                    </div>
+                    <div className={styles.description}>
+                        <h3>Description</h3>
+                    </div>
+                </div>
             </div> : <></>}
             {openB ? <div className={styles.panel}>
                 <div className={styles.close_btn} onClick={()=>{setOpenB(false)}}>
                     <AiOutlineClose size = {25}></AiOutlineClose>
                 </div>                
+                {/* //other panel elements go here */}
+                <div className={styles.content}>
+
+                </div>
             </div> : <></>}
 
         </div>

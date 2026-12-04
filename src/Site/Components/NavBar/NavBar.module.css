@@ -102,8 +102,22 @@
         color: aliceblue;
         background-color: #3A506B;
         border-radius: 20px;
+        cursor: pointer;
 
     }
+
+    .button_img_ctr{
+        width:80px;
+        height:80px;
+        object-fit: cover;
+        
+    }
+    .button_img_ctr img{
+        width:80px;
+        height:80px;
+        object-fit: cover;
+    }
+
 }
 
 @media screen and (min-width: 720px)
@@ -154,5 +168,17 @@
         color: aliceblue;
         background-color: #3A506B;
         border-radius: 20px;
+        cursor: pointer;
+    }
+    .button_img_ctr{
+        width:40px;
+        height:40px;
+        object-fit: cover;
+        
+    }
+    .button_img_ctr img{
+        width:40px;
+        height:40px;
+        object-fit: cover;
     }
 }

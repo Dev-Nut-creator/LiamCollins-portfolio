@@ -22,12 +22,16 @@ const NavBar = () => {
                         </li>
                         <li>
                             <button className={styles.button} onClick={()=>window.open("https://www.linkedin.com/in/liam-collins-5192552b8/")}>
-                                <img src = {linkedinLogo} width = {100} height = {100}></img>
+                                <div className={styles.button_img_ctr}>
+                                    <img src = {linkedinLogo}></img>
+                                </div>
                             </button>
                         </li>
                         <li>
                             <button className={styles.button} onClick={()=>window.open("https://github.com/Dev-Nut-creator")}>
-                                <img src = {GithubLogo} width = {80} height = {80}></img>
+                                <div className={styles.button_img_ctr}>
+                                    <img src = {GithubLogo}></img>
+                                </div>
                             </button>
                         </li>
                     </ul>

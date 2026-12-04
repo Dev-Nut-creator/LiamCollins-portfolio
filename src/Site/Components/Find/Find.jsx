@@ -19,13 +19,6 @@ const Find = () =>{
     return(
 
         <div className={styles.find}>
-            <div className={styles.heading}>
-                <h1 >Other Projects</h1>
-                <div className={styles.text}>
-
-                </div>
-
-            </div>
             <div className={styles.swiper}>
                 <Swiper
                     modules={[Navigation,Pagination,Scrollbar,A11y]}
