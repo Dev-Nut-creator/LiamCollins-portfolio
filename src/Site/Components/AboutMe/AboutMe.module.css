@@ -26,7 +26,7 @@
 }
 
 .buttonText{
-    font-family: 'Poppins',sans-serif;
+    font-family: PixelA, sans-serif;
     color :aliceblue;
     
 }
@@ -50,6 +50,7 @@
     animation-name: fadeIn;
     animation-duration: 2s;
     opacity: 1;
+    font-family: PixelA,sans-serif;
 }
 
 
@@ -73,11 +74,15 @@
     text-decoration: underline;
     text-decoration-color: #3A506B;
     color: #3A506B;
+    font-family: PixelA,sans-serif;
+
 }
 .textBody p{
     color: #3A506B;
     font-size: 1.13rem;
     text-align: center;
+    font-family: PixelA,sans-serif;
+
 }
 @media screen and (max-width: 720px) {
     .textBody
@@ -90,6 +95,8 @@
         animation-name: fadeIn;
         animation-duration: 2s;
         opacity: 1;
+        font-family: PixelA,sans-serif;
+
     }
     .heading{
         font-size: 2rem;
@@ -97,10 +104,13 @@
         text-decoration: underline;
         text-decoration-color: #3A506B;
         color: #3A506B;
+        font-family: PixelA,sans-serif;
+        
     }
     .textBody p{
         color: #3A506B;
         font-size: 1.13rem;
+        font-family: PixelA,sans-serif;
     }
 
 

@@ -2,9 +2,10 @@ import React , {useState} from 'react'
 import styles from './NavBar.module.css'
 import {AiOutlineMenu,AiOutlineClose,AiOutlineSearch,AiOutlineUser} from 'react-icons/ai'
 import AllProjects from '../AllProjects/AllProjects'
-
+import Banner from '../Banner/Banner'
 import linkedinLogo from '../../../assets/linkedin-logo.png'
 import GithubLogo from '../../../assets/GithubLogo.png'
+
 const NavBar = () => {
     const [nav,setNav] = useState(false)
     const [all,setAll] = useState(false)
@@ -13,6 +14,7 @@ const NavBar = () => {
         <div>
             <header className={styles.navbar}>
                 <nav>
+                    <Banner></Banner>
                     <ul className = {nav ? [styles.menu,styles.active].join(' ') : styles.menu}>
                         <li>
                             <button className={styles.button} onClick={()=>{window.open("https://drive.google.com/file/d/1C0brizohHxUNw9-HLZVNEGbQZ-QIuHeq/view?usp=sharing")}}>Download CV</button>
